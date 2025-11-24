@@ -1,6 +1,6 @@
 # Exercise 2: Using else after a successful try
 # ---------------------------------------------
-# Ask the user to type an integer.
+# Ask the user to type a number and convert it to an integer.
 # If the conversion succeeds, print "Conversion successful!" inside the else block.
 # If it fails, catch the error and display a message.
 # Always print "Attempt finished." in the finally block.

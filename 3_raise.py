@@ -7,7 +7,8 @@
 #
 # Then, inside a try block, ask the user for an age,
 # convert it to an integer, and validate it using check_age().
-
+# Catch the ValueError and print the error message if raised using:
+# except ValueError as e: print(e).
 
 # Sample Input:
 # Enter your age: 25
@@ -22,18 +23,3 @@
 # Error: Age must be a positive integer!
 
 # write your code here:
-
-# Sample Input:
-# Please type in a number: seven
-# Please type in a number: -3
-# Please type in a number: 8
-#
-# Sample Output:
-# You must type in an integer between 5 and 10
-# Attempt processed.
-# You must type in an integer between 5 and 10
-# Attempt processed.
-# Attempt processed.
-# You typed in: 8
-
-# write your code here

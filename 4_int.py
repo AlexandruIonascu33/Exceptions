@@ -1,4 +1,4 @@
-# Example exercise: Validating input within a numeric range using try / except / finally
+# Exercise 4: Validating input within a numeric range using try / except / finally
 # --------------------------------------------------------------------------------------
 # Write a function named read_input which:
 # - repeatedly asks the user for input using the given prompt
@@ -16,9 +16,9 @@
 # Please type in a number: 8
 #
 # Sample Output:
-# You must type in an integer between 5 and 10
+# You must type a valid integer!
 # Attempt processed.
-# You must type in an integer between 5 and 10
+# The number must be between 5 and 10.
 # Attempt processed.
 # Attempt processed.
 # You typed in: 8
