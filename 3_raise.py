@@ -16,6 +16,7 @@
 # Sample Output:
 # Age accepted.
 #
+
 # Sample Input (Error):
 # Enter your age: -5
 #
